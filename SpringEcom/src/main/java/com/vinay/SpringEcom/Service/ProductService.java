@@ -110,4 +110,7 @@ public class ProductService {
     }
 
 
+    public void saveProduct(Product product) {
+        productRepo.save(product);
+    }
 }
